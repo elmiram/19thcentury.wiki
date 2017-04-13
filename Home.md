@@ -2,7 +2,7 @@
 
 1) [Django](https://github.com/elmiram/19thcentury/wiki/Django)
 
-2) [Папки проекта и зачем они нужны]
+2) [Папки проекта и зачем они нужны](https://github.com/elmiram/19thcentury/wiki/%D0%9F%D0%B0%D0%BF%D0%BA%D0%B8-%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D0%B0)
 
 3) Важные файлы, которые нужно проверить, при внесении изменений
 
