@@ -1,0 +1,1 @@
+Веб-интерфейс корпуса написан на Django -- веб-фреймворке для Python. Для начала работы необходимо почитать про Django [здесь](https://docs.djangoproject.com/en/1.11/intro/tutorial01/) или [здесь](https://tutorial.djangogirls.org/ru/). Более тонкие вещи можно смотреть в документации к Django здесь(https://docs.djangoproject.com/en/1.11/).
