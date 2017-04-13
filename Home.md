@@ -1,6 +1,6 @@
 # Документация к проекту [Корпус текстов XIX века](http://www.web-corpora.net/19thcentury)
 
-1) Django
+1) [Django](https://github.com/elmiram/19thcentury/wiki/Django)
 
 2) Список папок в проекте и зачем они нужны
 
