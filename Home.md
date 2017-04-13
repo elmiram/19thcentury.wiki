@@ -11,3 +11,4 @@
     - Аннотации (Эля?) + цвета в аннотации (Маша)
     - [Поиск]
     - [Side bar]
+    - [Выгрузка](https://github.com/elmiram/19thcentury/wiki/%D0%92%D1%8B%D0%B3%D1%80%D1%83%D0%B7%D0%BA%D0%B0)
