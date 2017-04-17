@@ -1,5 +1,7 @@
 # Документация к проекту [Корпус текстов XIX века](http://www.web-corpora.net/19thcentury)
 
+[Список задач по корпусу](https://docs.google.com/spreadsheets/d/1kjBebuyRhTg90Q5xfAO8XQGG_Rl3u_rrrOpPUf6jMm4/edit#gid=0).
+
 1) [Django](https://github.com/elmiram/19thcentury/wiki/Django)
 
 2) [База данных](https://github.com/elmiram/19thcentury/wiki/%D0%91%D0%B0%D0%B7%D0%B0-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85)
